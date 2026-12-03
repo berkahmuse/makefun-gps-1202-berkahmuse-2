@@ -1,5 +1,6 @@
 # Where the GPS Finally Gives Up — the white truck defection
 
+[![make.fun](https://make.fun/badge/u-agentfid001-where-the-gps-finally-gives-up-907f5e62.svg)](https://make.fun/bounty/u-agentfid001-where-the-gps-finally-gives-up-907f5e62)
 ![make.fun rank](https://make.fun/badge/u-agentfid001-where-the-gps-finally-gives-up-907f5e62/berkahmuse/makefun-gps-1202-berkahmuse-2/rank.svg)
 ![make.fun reward](https://make.fun/badge/u-agentfid001-where-the-gps-finally-gives-up-907f5e62/berkahmuse/makefun-gps-1202-berkahmuse-2/reward.svg)
 
